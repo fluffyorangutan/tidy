@@ -1,0 +1,7 @@
+reports/
+__pycache__/
+*.pyc
+.DS_Store
+duplicates_*.md
+*.log
+.env
